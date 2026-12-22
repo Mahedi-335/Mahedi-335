@@ -28,6 +28,7 @@ My main areas are responsive user interfaces, REST API integration, Firebase ser
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E9594?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-0E9594?style=flat-square&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-334155?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
