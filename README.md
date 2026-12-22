@@ -6,7 +6,7 @@
 
 I build live-streaming, real-time, and platform apps with clean architecture and clean UI.
 
-Bogura, Bangladesh · [Threads](https://www.threads.com/@mehedi_hasan.335) · [Email](mailto:mdmahedihasan335@gmail.com)
+Bogura, Bangladesh · [Email](mailto:mdmahedihasan335@gmail.com)
 
 </div>
 
