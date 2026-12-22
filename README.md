@@ -71,13 +71,6 @@ A clinic platform for doctors, appointments, patient queues, prescriptions, diag
 **BazarCore** — Multi-vendor e-commerce marketplace
 A marketplace platform with vendor shops, product catalog, cart and checkout, payments, reviews, notifications, and admin / seller / customer roles. NestJS, TypeScript, PostgreSQL, and Redis backend with real-time updates, paired with a Flutter mobile client.
 
-## Public Work
-
-| Project | What it shows |
-| --- | --- |
-| [BMI Tracker — Kotlin](https://github.com/Mahedi-335/bmi-tracker-android-kotlin) | A modern Android BMI tracker with a clean gradient UI and simple health tracking |
-| [Firebase Login & Register — Kotlin](https://github.com/Mahedi-335/Firebase-Login-Register-Kotlin) | Email/password registration, login, logout, and forgot-password flow with Firebase Authentication |
-
 ## How I Work
 
 - Simple and clean first — decoration never replaces clarity
