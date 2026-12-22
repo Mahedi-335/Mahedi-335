@@ -47,6 +47,14 @@ One thing, one place. Every feature has one owner screen, every control does one
 ![SQLite](https://img.shields.io/badge/SQLite-0E9594?style=flat-square&logo=sqlite&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-0E9594?style=flat-square)
 
+**Backend Platforms**
+
+![NestJS](https://img.shields.io/badge/NestJS-0E9594?style=flat-square&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0E9594?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E9594?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-0E9594?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0E9594?style=flat-square&logo=docker&logoColor=white)
+
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
@@ -54,6 +62,14 @@ One thing, one place. Every feature has one owner screen, every control does one
 ![Android Studio](https://img.shields.io/badge/Android_Studio-334155?style=flat-square&logo=androidstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-334155?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-334155?style=flat-square&logo=postman&logoColor=white)
+
+## Featured Projects
+
+**ClinicFlow** — Multi-tenant healthcare management platform
+A clinic platform for doctors, appointments, patient queues, prescriptions, diagnostics, and billing, with role-based access for clinic staff. Flutter app with a NestJS and PostgreSQL backend, built as one clean system where every workflow has one clear owner.
+
+**BazarCore** — Multi-vendor e-commerce marketplace
+A marketplace platform with vendor shops, product catalog, cart and checkout, payments, reviews, notifications, and admin / seller / customer roles. NestJS, TypeScript, PostgreSQL, and Redis backend with real-time updates, paired with a Flutter mobile client.
 
 ## Public Work
 
